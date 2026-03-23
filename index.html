@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio Selector de Provoncias</title>
+    <script type="text/javascript">
+        function visible () {
+        let pais = document.getElementById("pais") ; 
+        let provincia = document.getElementById("provincia");
+        if (pais.value == "españa") {
+            provincia.style.visibility="visible" ;
+        }
+        else (provincia.style.visibility="hidden");
+    }
+    </script>
+</head>
+<body>
+    <h1>Provincias de Envio</h1>
+    <form action="procesa.php">
+        Pais: <select name="pais" id="pais" onchange="visible ()">
+            <option value="elige" selected>Elija Destino</option>
+            <option value="españa">España</option>
+            <option value="extranjero">Fuera de España</option>
+        </select>
+        <select name="provincia" id="provincia" style="visibility: hidden;">
+            <option value="cr">Ciudad Real</option>
+            <option value="ua">Guadalajara</option>
+            <option value="cu">Cuenca</option>
+            <option value="li" selected>Jaen</option>
+            <option value="ma">Malaga</option>
+        </select>
+    </form>
+</body>
+</html>
